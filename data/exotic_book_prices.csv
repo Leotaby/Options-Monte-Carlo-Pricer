@@ -1,0 +1,7 @@
+instrument,mc_price,ci95_halfwidth
+European call,9.412,0.0618
+European put,6.4776,0.0411
+Asian call (avg),5.3214,0.034
+Up-and-out call (B=130),3.5033,0.0281
+Down-and-in put (B=80),4.5233,0.0413
+Digital call (cash=1),0.5046,0.0021
